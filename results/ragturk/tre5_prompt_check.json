@@ -1,0 +1,9 @@
+{
+ "n_queries": 5579,
+ "document_format": "raw passage",
+ "variants": {
+  "instruct_card": 0.8803,
+  "raw": 0.8412,
+  "e5_query_prefix": 0.8693
+ }
+}

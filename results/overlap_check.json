@@ -1,0 +1,14 @@
+{
+ "ragturk": {
+  "n": 5579,
+  "mean_share": 0.655,
+  "median_share": 0.667,
+  "share_ge_0_8": 0.235
+ },
+ "turkish_law": {
+  "n": 446,
+  "mean_share": 0.439,
+  "median_share": 0.421,
+  "share_ge_0_8": 0.013
+ }
+}

@@ -1,0 +1,6 @@
+data/
+work/
+zemberek/lib/
+zemberek/build/
+__pycache__/
+.DS_Store

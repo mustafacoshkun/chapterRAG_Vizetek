@@ -1,0 +1,13 @@
+{
+ "n_queries": 5579,
+ "ndcg10": {
+  "plain_surface | original queries": 0.8405,
+  "plain_surface | ascii queries": 0.7234,
+  "plain_trunc5 | original queries": 0.861,
+  "plain_trunc5 | ascii queries": 0.773,
+  "folded_surface | original queries": 0.8405,
+  "folded_surface | ascii queries": 0.8405,
+  "folded_trunc5 | original queries": 0.8611,
+  "folded_trunc5 | ascii queries": 0.8611
+ }
+}
