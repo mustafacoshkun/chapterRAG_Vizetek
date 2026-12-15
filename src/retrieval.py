@@ -1,4 +1,4 @@
-"""BM25, Türkçe belirteçleme, kırpma, karşılıklı sıra birleştirme (RRF) ve erişim ölçütleri."""
+"""BM25, Türkçe belirteçleme, kırpma, karşılıklı sıra birleştirme (RRF) ve geri getirme ölçütleri."""
 
 import math
 import re

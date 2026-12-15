@@ -1,4 +1,4 @@
-"""Bütün erişim sistemlerini koşar, ölçütleri hesaplar, eşleştirilmiş rastgeleleştirme testi ve Holm düzeltmesi uygular."""
+"""Bütün geri getirme sistemlerini koşar, ölçütleri hesaplar, eşleştirilmiş rastgeleleştirme testi ve Holm düzeltmesi uygular."""
 
 import json
 import sys

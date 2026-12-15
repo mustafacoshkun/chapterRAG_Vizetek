@@ -1,10 +1,10 @@
-# Türkçe belge erişiminde biçimbilimsel çözümleme, yoğun ve hibrit erişim
+# Türkçe belgelerde geri getirme: biçimbilimsel çözümleme, yoğun ve hibrit geri getirme
 
-Bu depo, "Kurumsal Bilgi Yönetiminde Erişimle Zenginleştirilmiş Üretim: Mimari Bileşenler, Değerlendirme Ölçütleri ve Türkçe Uygulamalar İçin Tasarım Kararları" başlıklı kitap bölümündeki küçük ölçekli karşılaştırmanın kodunu ve sonuçlarını içerir.
+Bu depo, "Kurumsal Bilgi Yönetiminde Geri Getirmeli Artırılmış Üretim: Mimari Bileşenler, Değerlendirme Ölçütleri ve Türkçe Uygulamalar İçin Tasarım Kararları" başlıklı kitap bölümündeki küçük ölçekli karşılaştırmanın kodunu ve sonuçlarını içerir.
 
 ## Soru
 
-Türkçe belgelerde BM25'i yüzey biçimle, basit kırpmayla ya da biçimbilimsel lemmayla kullanmak, yoğun erişim ve hibrit erişimle karşılaştırıldığında nasıl bir fark yaratır? Türkçe karakterleri olmayan (ASCII) sorgular bu farkı nasıl etkiler?
+Türkçe belgelerde BM25'i yüzey biçimle, basit kırpmayla ya da biçimbilimsel lemmayla kullanmak, yoğun geri getirme ve hibrit geri getirmeyle karşılaştırıldığında nasıl bir fark yaratır? Türkçe karakterleri olmayan (ASCII) sorgular bu farkı nasıl etkiler?
 
 ## Veri
 
@@ -34,7 +34,7 @@ Ana ölçüt nDCG@10'dur. Recall@10, Recall@50 ve MRR@10 da raporlanır. Sistem 
 
 | Yol | İçerik |
 |---|---|
-| `src/` | Veri hazırlama, erişim, değerlendirme ve kontrol betikleri |
+| `src/` | Veri hazırlama, geri getirme, değerlendirme ve kontrol betikleri |
 | `zemberek/src/Lemmatize.java` | Satır satır `kimlik<TAB>metin` okuyup lemma dizisi yazan program |
 | `scripts/` | İndirme ve bütün koşuları yeniden üretme komutları |
 | `results/ragturk`, `results/law` | Özgün sorgularla sonuçlar |
@@ -58,7 +58,7 @@ Gömme hesapları Apple M serisi işlemcide MPS ile yapılmıştır. GPU yoksa C
 
 ## Sınırlar
 
-- RAGTurk soruları dil modeliyle kaynak parçadan üretilmiştir. Mevzuat sorularının bir kısmı elle yazılmış, bir kısmı dil modeliyle üretilmiştir ve hukukçu denetiminden geçmemiştir. Kaynak parçadan üretilen sorular sözcük örtüşmesini artırabilir ve sözcük tabanlı erişimi kayırabilir.
+- RAGTurk soruları dil modeliyle kaynak parçadan üretilmiştir. Mevzuat sorularının bir kısmı elle yazılmış, bir kısmı dil modeliyle üretilmiştir ve hukukçu denetiminden geçmemiştir. Kaynak parçadan üretilen sorular sözcük örtüşmesini artırabilir ve sözcük tabanlı geri getirmeyi kayırabilir.
 - RAGTurk için soru üretici model kaynaklarda farklı geçmektedir. Makale gpt-oss:120B'yi, veri dosyalarının üstverisi gemini-2.5-flash'ı gösterir.
 - Altın parça sayısı azdır. İşaretlenmemiş bir parçadaki doğru bilgi isabet sayılmaz.
 - Hibrit birleşimde ağırlık ayarı yapılmamıştır. Yeniden sıralama ve yanıt üretimi ölçülmemiştir.
